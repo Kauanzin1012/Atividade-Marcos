@@ -1,0 +1,11 @@
+CRUD 
+    CREATE 
+    READ 
+    UPDATE 
+    DELETE 
+const numeros = [1, 2, 3, 4, 5]
+indice           0  1  2  3  4
+posicao          1 2 3 4 5  
+
+a linha '19' salva o novo nome
+a linha '20' salva a nova idade
